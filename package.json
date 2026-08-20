@@ -1,0 +1,41 @@
+{
+  "name": "colortattoo-perceptual-theme-model",
+  "version": "1.0.0",
+  "description": "A tattoo-practice-informed, human-benchmarked perceptual color-theme extractor",
+  "type": "module",
+  "license": "MIT",
+  "author": "Alexey Karpov",
+  "exports": "./src/model.ts",
+  "files": [
+    "benchmark",
+    "docs",
+    "scripts",
+    "src",
+    "tests",
+    "CITATION.cff",
+    "CONTRIBUTING.md",
+    "METHODOLOGY.md",
+    "NOTICE.md",
+    "PAPER_RU.md",
+    "PRIVACY.md",
+    "README.en.md",
+    "README.md",
+    "RESULTS.md",
+    "SECURITY.md",
+    "tsconfig.json",
+    "vitest.config.ts"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "benchmark": "tsx benchmark/run.ts",
+    "privacy:check": "node scripts/privacy-check.mjs",
+    "check": "npm run test && npm run privacy:check"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "sharp": "^0.35.3",
+    "tsx": "^4.20.0",
+    "typescript": "^5.2.2",
+    "vitest": "^4.1.10"
+  }
+}

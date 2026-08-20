@@ -1,0 +1,10 @@
+node_modules/
+coverage/
+dist/
+benchmark/data/
+benchmark/output/
+*.zip
+*.log
+.env
+.env.*
+!.env.example

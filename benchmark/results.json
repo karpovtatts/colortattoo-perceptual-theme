@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "dataset": {
+    "name": "Stanford Color Themes Dataset — set1",
+    "images": 40,
+    "turkThemes": 1600,
+    "artistThemes": 110,
+    "archiveMd5": "E892605C5200F3C57C38524EB1C6551E"
+  },
+  "metric": "mean minimum-bipartite-matched CIELAB DeltaE76; lower is better",
+  "results": {
+    "previousProductSummary": { "turk": 24.83203624297118 },
+    "colorTattooCompactLabMedoid": { "turk": 20.49929611490049, "artist": 21.913526693393788 },
+    "stanfordKMeans": { "turk": 20.846770597580548, "artist": 22.101987545605798 },
+    "stanfordCMeans": { "turk": 21.78591123012456, "artist": 22.200369445775017 },
+    "stanfordTrainedModelTestSubset": { "images": 10, "turk": 19.548884659211154, "artist": 19.87957649595277 }
+  },
+  "privacy": "Aggregate values only; no participant rows, IDs, logs, images or local paths."
+}
