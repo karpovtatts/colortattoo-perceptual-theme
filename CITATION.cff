@@ -9,7 +9,7 @@ authors:
     given-names: Alexey
     affiliation: "Tattoo artist, Tomsk, Russia"
 abstract: "A tattoo-practice-informed perceptual color-theme extractor evaluated against human- and artist-selected themes from the Stanford Color Themes Dataset."
-license: MIT
+license: BSD-3-Clause-Attribution
 keywords:
   - color extraction
   - CIELAB

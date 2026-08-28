@@ -1,6 +1,6 @@
 # Third-party material
 
-This repository contains original documentation and implementation by Alexey Karpov under the MIT License.
+This repository contains original documentation and implementation by Alexey Karpov under the BSD-3-Clause-Attribution license (see [`LICENSE`](LICENSE)). Any redistribution, in any form, must retain the acknowledgment required by clause 4 of that license.
 
 The Stanford Color Themes Dataset is **not redistributed here**. Benchmark users download it from the author’s current URL:
 

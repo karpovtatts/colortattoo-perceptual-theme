@@ -37,4 +37,4 @@ npm run benchmark -- "/path/to/colorThemes-dataset/eval/set1"
 
 The Stanford dataset is not bundled or downloaded automatically. See [`NOTICE.md`](NOTICE.md), [`METHODOLOGY.md`](METHODOLOGY.md), and [`PRIVACY.md`](PRIVACY.md).
 
-Code and documentation: MIT © 2026 Alexey Karpov.
+Code and documentation: BSD-3-Clause-Attribution © 2026 Alexey Karpov — free to use and modify, but any redistribution in any form must retain the author acknowledgment (clause 4 in [`LICENSE`](LICENSE)).

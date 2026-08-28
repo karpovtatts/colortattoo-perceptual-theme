@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "A tattoo-practice-informed, human-benchmarked perceptual color-theme extractor",
   "type": "module",
-  "license": "MIT",
+  "license": "BSD-3-Clause-Attribution",
   "author": "Alexey Karpov",
   "exports": "./src/model.ts",
   "files": [

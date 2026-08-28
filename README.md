@@ -64,6 +64,6 @@ npm run benchmark -- "D:/datasets/colorThemes-dataset/eval/set1"
 
 ## Лицензия и данные
 
-Код и документация — MIT © 2026 Alexey Karpov. Stanford Dataset не включён. Права на изображения и исходные данные принадлежат их владельцам; см. [`NOTICE.md`](NOTICE.md).
+Код и документация — BSD-3-Clause-Attribution © 2026 Alexey Karpov: свободное использование и модификация, но любое распространение в любой форме обязано сохранять указание автора (пункт 4 в [`LICENSE`](LICENSE)). Stanford Dataset не включён. Права на изображения и исходные данные принадлежат их владельцам; см. [`NOTICE.md`](NOTICE.md).
 
 Если используете работу, пожалуйста, цитируйте и ColorTattoo, и Lin & Hanrahan 2013. Готовая запись находится в [`CITATION.cff`](CITATION.cff).
