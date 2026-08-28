@@ -2,7 +2,7 @@
 
 An open, tattoo-practice-informed color-theme extractor evaluated against human- and artist-selected themes from the Stanford Color Themes Dataset.
 
-The practical problem was formulated by **Alexey Karpov, a tattoo artist with 12 years of professional experience**. In studio work, a useful theme is not merely the five largest pixel populations. A small contrasting accent can define an image, while an RGB average can produce a color that never existed in the reference.
+The practical problem was formulated by **Alexey Karpov, a tattoo artist with 12 years of professional experience (Tomsk, Russia)**. In studio work, a useful theme is not merely the five largest pixel populations. A small contrasting accent can define an image, while an RGB average can produce a color that never existed in the reference.
 
 The model therefore:
 
